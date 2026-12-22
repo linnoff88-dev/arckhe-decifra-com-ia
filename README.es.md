@@ -1,6 +1,6 @@
 # Decifra com IA
 
-[![Decifra com IA: la carta que pasó 217 años sin ser leída](guia/assets/banner-es.jpg)](https://inematds.github.io/decifra-com-ia/guia/es/)
+[![Decifra com IA: la carta que pasó 217 años sin ser leída](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-decifra-com-ia/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 Español**
 
@@ -12,7 +12,7 @@ Una carta cifrada del ejército de Napoleón, de 1809, pasó 217 años sin ser l
 
 ## 📖 Guía de uso
 
-Guía completa (página de presentación y pasos fáciles de seguir, sin tecnicismos) en **https://inematds.github.io/decifra-com-ia/guia/es/**
+Guía completa (página de presentación y pasos fáciles de seguir, sin tecnicismos) en **https://linnoff88-dev.github.io/arckhe-decifra-com-ia/guia/es/**
 
 - Lista de verificación (pregunta correcta + respuesta verificada): [CHECKLIST.md](CHECKLIST.md) (en portugués)
 - Construir desde cero: [PLAYBOOK.md](PLAYBOOK.md) (en portugués)
@@ -22,7 +22,7 @@ Guía completa (página de presentación y pasos fáciles de seguir, sin tecnici
 Abre Claude Code o Codex en una carpeta tuya y pega lo siguiente:
 
 ```text
-Lee el repositorio https://github.com/inematds/decifra-com-ia (el README, el CHECKLIST.md y el decifra.py). Explícame en palabras sencillas qué hace y qué no hace. No instales ni cambies nada hasta que te dé permiso. Cuando te lo dé, descarga el kit en una carpeta mía, ejecuta las pruebas y muéstrame que pasaron. Luego ejecuta la demostración y explícame el informe. Después, pídeme un mensaje en portugués de unas ocho a diez frases, con al menos 300 letras (el kit solo trae la tabla del portugués), cífralo con el kit, vuelve a descifrarlo y muéstrame cuántas letras acertó el programa y cuántas rondas llegaron al mismo texto. Por último, usa el CHECKLIST.md conmigo la próxima vez que te pida leer un documento difícil: muéstrame de dónde salió cada respuesta y cómo puedo verificarla.
+Lee el repositorio https://github.com/linnoff88-dev/arckhe-decifra-com-ia (el README, el CHECKLIST.md y el decifra.py). Explícame en palabras sencillas qué hace y qué no hace. No instales ni cambies nada hasta que te dé permiso. Cuando te lo dé, descarga el kit en una carpeta mía, ejecuta las pruebas y muéstrame que pasaron. Luego ejecuta la demostración y explícame el informe. Después, pídeme un mensaje en portugués de unas ocho a diez frases, con al menos 300 letras (el kit solo trae la tabla del portugués), cífralo con el kit, vuelve a descifrarlo y muéstrame cuántas letras acertó el programa y cuántas rondas llegaron al mismo texto. Por último, usa el CHECKLIST.md conmigo la próxima vez que te pida leer un documento difícil: muéstrame de dónde salió cada respuesta y cómo puedo verificarla.
 ```
 
 ## Qué queda fuera del alcance del kit
@@ -45,7 +45,7 @@ Lee el repositorio https://github.com/inematds/decifra-com-ia (el README, el CHE
 ### Descargar
 
 ```bash
-git clone https://github.com/inematds/decifra-com-ia.git
+git clone https://github.com/linnoff88-dev/arckhe-decifra-com-ia.git
 cd decifra-com-ia
 ```
 
@@ -85,7 +85,7 @@ Fíjate en «igrema» en lugar de «igreja» y en «asenida» en lugar de «aven
 
 ### Cómo funciona por dentro
 
-- `dados/quadgramas-pt.json` registra cuántas veces aparece cada grupo de 4 letras en portugués (29.868 grupos, contados en ~1,5 millones de letras de guiones de INEMA en portugués). El repositorio solo incluye el conteo.
+- `dados/quadgramas-pt.json` registra cuántas veces aparece cada grupo de 4 letras en portugués (29.868 grupos, contados en ~1,5 millones de letras de guiones de ARCKHÉ AI en portugués). El repositorio solo incluye el conteo.
 - La puntuación de un texto se obtiene al sumar el logaritmo de la frecuencia de cada grupo de 4 letras y restar una penalización si la frecuencia de las letras obtenidas se aleja de la del portugués. Sin esa penalización, la búsqueda llena el texto de «eseses».
 - En cada paso del recocido simulado, el programa cambia la letra asignada a un signo o intercambia las letras de dos signos. Solo calcula la diferencia de puntuación en los fragmentos afectados. Acepta el cambio si mejora la puntuación y también puede aceptarlo si la empeora, con una probabilidad que baja a lo largo de la ronda.
 - `conferir` ejecuta N rondas con semillas distintas, se queda con la de mayor puntuación y cuenta cuántas llegaron al mismo texto.
@@ -127,7 +127,7 @@ Quién hace cada paso: 🧠 tú en una sesión con la IA · ⚙️ script · �
 | # | Paso | Comando | Quién |
 |---|---|---|---|
 | 1 | Pedirle a la IA que lea y explique el kit (cualquier cambio requiere tu permiso) | pegar el pedido de «Para empezar sin programar» | 🧠 |
-| 2 | Descargar el kit | `git clone https://github.com/inematds/decifra-com-ia.git` | ⚙️ |
+| 2 | Descargar el kit | `git clone https://github.com/linnoff88-dev/arckhe-decifra-com-ia.git` | ⚙️ |
 | 3 | Ejecutar las pruebas | `python3 -m unittest discover -s tests -v` | ⚙️ |
 | 4 | Ver el método en acción | `python3 decifra.py demo` | ⚙️ |
 | 5 | Cifrar un mensaje tuyo | `python3 decifra.py cifrar recado.txt --homofonos 2 > cifra.txt` | ⚙️ |
@@ -138,7 +138,7 @@ Quién hace cada paso: 🧠 tú en una sesión con la IA · ⚙️ script · �
 
 ## Tres formas de explorar el proyecto
 
-- **Hoja de ruta (entender).** La guía está en https://inematds.github.io/decifra-com-ia/guia/es/
+- **Hoja de ruta (entender).** La guía está en https://linnoff88-dev.github.io/arckhe-decifra-com-ia/guia/es/
 - **Manual (construir desde cero).** [PLAYBOOK.md](PLAYBOOK.md) (en portugués)
 - **Kit (usar).** Este repositorio.
 

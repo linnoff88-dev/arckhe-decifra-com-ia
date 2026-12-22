@@ -1,6 +1,6 @@
 # Decifra com IA
 
-[![Decifra com IA: a carta que ficou 217 anos sem ser lida](guia/assets/banner.jpg)](https://inematds.github.io/decifra-com-ia/guia/)
+[![Decifra com IA: a carta que ficou 217 anos sem ser lida](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-decifra-com-ia/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -17,7 +17,7 @@ API; precisa só do Python 3.8 ou mais novo.
 
 ## 📖 Guia de uso
 
-Guia completo (landing + passo a passo, sem nada técnico): **https://inematds.github.io/decifra-com-ia/guia/**
+Guia completo (landing + passo a passo, sem nada técnico): **https://linnoff88-dev.github.io/arckhe-decifra-com-ia/guia/**
 
 - Checklist de conferência (pergunta certa + resposta conferida): [CHECKLIST.md](CHECKLIST.md)
 - Construir do zero: [PLAYBOOK.md](PLAYBOOK.md)
@@ -27,7 +27,7 @@ Guia completo (landing + passo a passo, sem nada técnico): **https://inematds.g
 Abra o Claude Code ou o Codex numa pasta sua e cole:
 
 ```text
-Leia o repositório https://github.com/inematds/decifra-com-ia (o README, o CHECKLIST.md e o decifra.py). Me explique em linguagem simples o que ele faz e o que não faz. Não instale nem mude nada antes do meu sim. Com o meu sim: baixe o kit numa pasta minha, rode os testes e me mostre que passaram. Depois rode a demonstração e me explique o relatório. Em seguida, me peça um recado em português de umas oito a dez frases, com pelo menos 300 letras (o kit só traz a tabela do português), cifre com o kit, decifre de volta e me mostre quantas letras acertou e quantas rodadas chegaram no mesmo texto. Por fim, use o CHECKLIST.md comigo na próxima vez que eu pedir para você ler um documento difícil: me mostre de onde veio cada resposta e como eu confiro.
+Leia o repositório https://github.com/linnoff88-dev/arckhe-decifra-com-ia (o README, o CHECKLIST.md e o decifra.py). Me explique em linguagem simples o que ele faz e o que não faz. Não instale nem mude nada antes do meu sim. Com o meu sim: baixe o kit numa pasta minha, rode os testes e me mostre que passaram. Depois rode a demonstração e me explique o relatório. Em seguida, me peça um recado em português de umas oito a dez frases, com pelo menos 300 letras (o kit só traz a tabela do português), cifre com o kit, decifre de volta e me mostre quantas letras acertou e quantas rodadas chegaram no mesmo texto. Por fim, use o CHECKLIST.md comigo na próxima vez que eu pedir para você ler um documento difícil: me mostre de onde veio cada resposta e como eu confiro.
 ```
 
 ## O que ele não faz
@@ -51,7 +51,7 @@ Leia o repositório https://github.com/inematds/decifra-com-ia (o README, o CHEC
 ### Baixar
 
 ```bash
-git clone https://github.com/inematds/decifra-com-ia.git
+git clone https://github.com/linnoff88-dev/arckhe-decifra-com-ia.git
 cd decifra-com-ia
 ```
 
@@ -93,7 +93,7 @@ raras trocadas. É a lição do kit: conferir o sentido. Com `--chave` para os s
 ### Como funciona por dentro
 
 - `dados/quadgramas-pt.json`: quantas vezes cada grupo de 4 letras aparece no português (29.868 grupos, contados
-  em ~1,5 milhão de letras de roteiros em português do INEMA; só a contagem vai no repositório).
+  em ~1,5 milhão de letras de roteiros em português do ARCKHÉ AI; só a contagem vai no repositório).
 - A nota de um texto é a soma do log da frequência de cada grupo de 4 letras, menos uma penalidade quando a
   frequência das letras lidas foge da do português (sem ela, a busca enche o texto de "eseses").
 - Recozimento simulado: a cada passo troca a letra de um sinal (ou troca as letras de dois sinais), calcula só a
@@ -141,7 +141,7 @@ Quem faz: 🧠 você numa sessão com a IA · ⚙️ script · 🤖 `claude -p` 
 | # | Passo | Comando | Quem |
 |---|---|---|---|
 | 1 | Pedir à IA que leia o kit e explique (não muda nada sem o seu sim) | colar o pedido de "Para começar sem programar" | 🧠 |
-| 2 | Baixar o kit | `git clone https://github.com/inematds/decifra-com-ia.git` | ⚙️ |
+| 2 | Baixar o kit | `git clone https://github.com/linnoff88-dev/arckhe-decifra-com-ia.git` | ⚙️ |
 | 3 | Rodar os testes | `python3 -m unittest discover -s tests -v` | ⚙️ |
 | 4 | Ver o método funcionando | `python3 decifra.py demo` | ⚙️ |
 | 5 | Cifrar um recado seu | `python3 decifra.py cifrar recado.txt --homofonos 2 > cifra.txt` | ⚙️ |
@@ -152,7 +152,7 @@ Quem faz: 🧠 você numa sessão com a IA · ⚙️ script · 🤖 `claude -p` 
 
 ## Três visões
 
-- **Roadmap (entender):** o guia — https://inematds.github.io/decifra-com-ia/guia/
+- **Roadmap (entender):** o guia — https://linnoff88-dev.github.io/arckhe-decifra-com-ia/guia/
 - **Playbook (construir do zero):** [PLAYBOOK.md](PLAYBOOK.md)
 - **Kit (usar):** este repositório.
 

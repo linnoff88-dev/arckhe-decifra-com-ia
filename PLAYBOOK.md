@@ -72,5 +72,5 @@ recado ──cifrar──▶ sinais ──┬─ rodada 1 ─┐
 
 ## 6. Guia
 
-O guia (`guia/`) segue o padrão INEMA de guia de projeto, publicado pelo GitHub Pages via Actions
+O guia (`guia/`) segue o padrão ARCKHÉ AI de guia de projeto, publicado pelo GitHub Pages via Actions
 (`.github/workflows/pages.yml`).

@@ -1,6 +1,6 @@
 # Decifra com IA
 
-[![Decifra com IA: the letter that went unread for 217 years](guia/assets/banner-en.jpg)](https://inematds.github.io/decifra-com-ia/guia/en/)
+[![Decifra com IA: the letter that went unread for 217 years](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-decifra-com-ia/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 English · 🇪🇸 [Español](README.es.md)**
 
@@ -12,7 +12,7 @@ An encrypted letter from Napoleon’s army, written in 1809, went unread for 217
 
 ## 📖 User guide
 
-Complete guide (landing page and nontechnical walkthrough) — **https://inematds.github.io/decifra-com-ia/guia/en/**
+Complete guide (landing page and nontechnical walkthrough) — **https://linnoff88-dev.github.io/arckhe-decifra-com-ia/guia/en/**
 
 - Verification checklist (ask the right question and verify the answer) — [CHECKLIST.md](CHECKLIST.md) (in Portuguese)
 - Build from scratch — [PLAYBOOK.md](PLAYBOOK.md) (in Portuguese)
@@ -22,7 +22,7 @@ Complete guide (landing page and nontechnical walkthrough) — **https://inematd
 Open Claude Code or Codex in a folder of your own and paste the following:
 
 ```text
-Read the repository at https://github.com/inematds/decifra-com-ia (the README, CHECKLIST.md, and decifra.py). Explain in plain language what it does and what it doesn't do. Don't install or change anything until I say yes. Once I say yes, download the kit into a folder of mine, run the tests, and show me that they passed. Then run the demo and explain the report. Next, ask me for a message in Portuguese of about eight to ten sentences, at least 300 letters (the kit only includes the Portuguese table), encrypt it with the kit, decrypt it, and show me how many letters were correct and how many runs returned the same text. Finally, use CHECKLIST.md with me the next time I ask you to read a difficult document. Show me where each answer came from and how I can verify it.
+Read the repository at https://github.com/linnoff88-dev/arckhe-decifra-com-ia (the README, CHECKLIST.md, and decifra.py). Explain in plain language what it does and what it doesn't do. Don't install or change anything until I say yes. Once I say yes, download the kit into a folder of mine, run the tests, and show me that they passed. Then run the demo and explain the report. Next, ask me for a message in Portuguese of about eight to ten sentences, at least 300 letters (the kit only includes the Portuguese table), encrypt it with the kit, decrypt it, and show me how many letters were correct and how many runs returned the same text. Finally, use CHECKLIST.md with me the next time I ask you to read a difficult document. Show me where each answer came from and how I can verify it.
 ```
 
 ## What it doesn’t do
@@ -45,7 +45,7 @@ Read the repository at https://github.com/inematds/decifra-com-ia (the README, C
 ### Download
 
 ```bash
-git clone https://github.com/inematds/decifra-com-ia.git
+git clone https://github.com/linnoff88-dev/arckhe-decifra-com-ia.git
 cd decifra-com-ia
 ```
 
@@ -86,7 +86,7 @@ Notice “igrema” where the text should read “igreja” and “asenida” wh
 
 ### How it works
 
-- `dados/quadgramas-pt.json` records how often each group of 4 letters appears in Portuguese (29,868 groups counted in ~1.5 million letters from INEMA’s Portuguese scripts. The repository contains only the counts).
+- `dados/quadgramas-pt.json` records how often each group of 4 letters appears in Portuguese (29,868 groups counted in ~1.5 million letters from ARCKHÉ AI’s Portuguese scripts. The repository contains only the counts).
 - A text’s score is the sum of the log frequencies of its groups of 4 letters, minus a penalty when the decoded letter frequencies diverge from those of Portuguese. Without the penalty, the search fills the text with sequences such as “eseses.”
 - Simulated annealing changes the letter assigned to one symbol or swaps the letters assigned to two symbols at each step. It calculates the score difference only for the affected parts and accepts the change if the score improves. It can also accept a worse score with a probability that decreases during the run.
 - `conferir` runs N times with different seeds, keeps the highest-scoring result, and counts how many runs reached the same text.
@@ -128,7 +128,7 @@ Who does each step — 🧠 you in a session with AI · ⚙️ script · 🤖 `c
 | # | Step | Command | Who |
 |---|---|---|---|
 | 1 | Ask the AI to read and explain the kit and wait for your approval before making changes | Paste the prompt from “Getting started without coding” | 🧠 |
-| 2 | Download the kit | `git clone https://github.com/inematds/decifra-com-ia.git` | ⚙️ |
+| 2 | Download the kit | `git clone https://github.com/linnoff88-dev/arckhe-decifra-com-ia.git` | ⚙️ |
 | 3 | Run the tests | `python3 -m unittest discover -s tests -v` | ⚙️ |
 | 4 | See the method in action | `python3 decifra.py demo` | ⚙️ |
 | 5 | Encrypt a message of your own | `python3 decifra.py cifrar recado.txt --homofonos 2 > cifra.txt` | ⚙️ |
@@ -139,7 +139,7 @@ Who does each step — 🧠 you in a session with AI · ⚙️ script · 🤖 `c
 
 ## Three ways to use the project
 
-- **Roadmap (understand)** — the guide at https://inematds.github.io/decifra-com-ia/guia/en/
+- **Roadmap (understand)** — the guide at https://linnoff88-dev.github.io/arckhe-decifra-com-ia/guia/en/
 - **Playbook (build from scratch)** — [PLAYBOOK.md](PLAYBOOK.md) (in Portuguese)
 - **Kit (use)** — this repository.
 
